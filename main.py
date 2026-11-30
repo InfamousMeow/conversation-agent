@@ -302,7 +302,7 @@ def group_by_aggregate(
 
 
 agent = agents.Agent(
-    model="mistral-large-4",
+    model="mistral-medium-latest",
     name="data-analyst",
     instructions=(
         "You are a conversational data analyst. The user gives you a link to a CSV, txt or html "
