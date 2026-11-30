@@ -1,0 +1,13 @@
+[project]
+name = "data-analyst-agent"
+version = "0.1.0"
+description = "Conversational data analyst over files in Google Drive"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents==1.1.0",
+    "pandas>=2.2",
+    "lxml>=5.0",
+]
+
+[tool.mistralai.agents]
+entrypoint = "main:agent"
